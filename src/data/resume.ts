@@ -38,8 +38,8 @@ export const resumeData: readonly ResumeData[] = [
     ],
     targetAudience:
       'Backend / Full-Stack / Platform Engineering and Generative-AI roles',
-    lastUpdated: 'Oct 2026',
-    fileSize: '310 KB',
+    lastUpdated: 'Dec 2026',
+    fileSize: '98 KB',
     type: 'sde',
     roleTitle: 'Software Engineer',
     name: 'Aditya Gambhir',
