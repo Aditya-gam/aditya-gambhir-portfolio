@@ -187,7 +187,6 @@ aditya-gambhir-portfolio/
 ├── .env.local                 # Environment variables (create this)
 ├── .env.example              # Environment template (optional)
 ├── .gitignore                # Git ignore rules
-├── components.json           # shadcn/ui configuration
 ├── eslint.config.mjs         # ESLint configuration
 ├── next.config.ts            # Next.js configuration
 ├── package.json              # Dependencies and scripts

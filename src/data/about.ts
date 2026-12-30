@@ -159,7 +159,7 @@ export const aboutData: AboutData = {
   },
 
   // ────────────────────────────────────────────
-  // SKILLS MATRIX (categories aligned to SkillCategory enum in skills.ts)
+  // SKILLS MATRIX (grouped by category)
   // ────────────────────────────────────────────
   skillsMatrix: [
     {

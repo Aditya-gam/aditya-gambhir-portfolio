@@ -1058,7 +1058,7 @@ export default function PortfolioClient({
         style={{
           position: 'fixed',
           inset: 0,
-          zIndex: 48,
+          zIndex: 51,
           background: 'rgba(8,5,20,.5)',
           backdropFilter: 'blur(3px)',
           WebkitBackdropFilter: 'blur(3px)',
@@ -1072,7 +1072,7 @@ export default function PortfolioClient({
           top: 0,
           right: 0,
           bottom: 0,
-          zIndex: 49,
+          zIndex: 52,
           width: 'min(84vw,330px)',
           display: 'flex',
           flexDirection: 'column',
@@ -2098,7 +2098,8 @@ export default function PortfolioClient({
           <div
             style={{
               display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit,minmax(340px,1fr))',
+              gridTemplateColumns:
+                'repeat(auto-fit,minmax(min(340px,100%),1fr))',
               gap: 18,
               marginBottom: 18,
             }}
@@ -2334,7 +2335,8 @@ export default function PortfolioClient({
             <div
               style={{
                 display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fit,minmax(300px,1fr))',
+                gridTemplateColumns:
+                  'repeat(auto-fit,minmax(min(300px,100%),1fr))',
                 gap: 16,
               }}
             >
@@ -2427,6 +2429,7 @@ export default function PortfolioClient({
           >
             <div
               style={{
+                minWidth: 0,
                 borderRadius: 18,
                 padding: '22px 24px',
                 background: 'var(--card-bg)',
@@ -2453,7 +2456,8 @@ export default function PortfolioClient({
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'space-between',
-                      gap: 12,
+                      flexWrap: 'wrap',
+                      gap: '6px 12px',
                       padding: '11px 14px',
                       borderRadius: 12,
                       background: 'var(--bg-soft)',
@@ -2464,6 +2468,7 @@ export default function PortfolioClient({
                       style={{
                         display: 'flex',
                         alignItems: 'center',
+                        flex: '1 1 180px',
                         gap: 11,
                         minWidth: 0,
                       }}
@@ -2496,11 +2501,11 @@ export default function PortfolioClient({
                       </span>
                       <span
                         style={{
+                          minWidth: 0,
                           font: '500 13px Geist',
+                          lineHeight: 1.35,
                           color: 'var(--fg)',
-                          whiteSpace: 'nowrap',
-                          overflow: 'hidden',
-                          textOverflow: 'ellipsis',
+                          overflowWrap: 'break-word',
                         }}
                       >
                         {c.title}

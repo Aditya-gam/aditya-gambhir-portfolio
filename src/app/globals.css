@@ -259,11 +259,16 @@ a[data-nav][data-active='true'] {
   pointer-events: auto;
 }
 [data-mobile] {
+  visibility: hidden;
   transform: translateX(105%);
-  transition: transform 0.36s cubic-bezier(0.4, 0, 0.2, 1);
+  transition:
+    transform 0.36s cubic-bezier(0.4, 0, 0.2, 1),
+    visibility 0s 0.36s;
 }
 [data-mobile][data-open='true'] {
+  visibility: visible;
   transform: translateX(0);
+  transition-delay: 0s;
 }
 
 /* Cursor-spotlight cards */
