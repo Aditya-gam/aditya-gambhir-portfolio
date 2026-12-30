@@ -16,7 +16,6 @@ const eslintConfig = [
       'build/**',
       'dist/**',
       'out/**',
-      'cypress/**',
       'coverage/**',
       '**/*.cjs',
       'next-env.d.ts',

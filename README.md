@@ -75,4 +75,4 @@ Content lives in `src/data/*` — editing copy is a data change, not a component
 
 ## License
 
-MIT.
+[MIT](LICENSE).
