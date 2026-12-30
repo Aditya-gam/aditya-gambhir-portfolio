@@ -9,7 +9,7 @@ export const featuredProjects: ProjectData[] = [
   {
     title: 'Navigate LA28',
     description:
-      'Full-stack geospatial platform for Olympic venue navigation: interactive mapping, nearest bus-stop and amenity search, and direct bus-route and attraction planning, backed by a Spark/Hadoop pipeline processing 1M+ records a minute. Built with a 4-person team.',
+      'Full-stack geospatial platform for Olympic venue navigation: interactive mapping, nearest bus-stop and amenity search, and direct bus-route and attraction planning, backed by a Spark/Hadoop pipeline (on the submission branch) processing 1M+ records a minute. Built with a 4-person team.',
     bullets: [
       'React 18 + Redux, FastAPI, PostGIS',
       'Spark + Hadoop/HDFS, 1M+ records/min',
@@ -96,7 +96,7 @@ export const moreProjects: ProjectData[] = [
   {
     title: 'Dockership',
     description:
-      'Containerized freight-ship platform automating container loading, unloading and weight-balancing.',
+      'Containerized freight-ship platform automating container loading, unloading and weight-balancing. Team project, forked from jgonz671/Dockership.',
     bullets: [
       'Dockerized deployment',
       'Real-time 2D visualization',
@@ -126,8 +126,12 @@ export const moreProjects: ProjectData[] = [
   {
     title: 'Transformer Crowd Localization',
     description:
-      'End-to-end transformer predicting head positions in dense crowds with Hungarian matching.',
-    bullets: ['Transformer backbone', 'EBC framework', 'MAE metrics'],
+      'Conditional DETR-style transformer for predicting head positions in dense crowds with Hungarian matching. Prototype in progress: the model is written, training is not finished.',
+    bullets: [
+      'Conditional DETR in PyTorch',
+      'ResNet-50 backbone',
+      'Hungarian matching',
+    ],
     imageSrc: '/projects/crowd-transformer.svg',
     imageAlt: 'Crowd localisation heat-map',
     featured: false,
@@ -140,14 +144,18 @@ export const moreProjects: ProjectData[] = [
   {
     title: 'Image Deblurring Autoencoders',
     description:
-      'U-Net convolutional autoencoder hitting state-of-the-art PSNR/SSIM across datasets.',
-    bullets: ['U-Net architecture', 'CelebA & GoPro', 'Adam optimizer'],
+      'Convolutional autoencoder in PyTorch that restores sharp images from blurred ones, trained and compared across several public datasets. Built with Pratyay Dutta.',
+    bullets: [
+      'Convolutional autoencoder',
+      'CelebA & GoPro',
+      'PSNR & SSIM evaluation',
+    ],
     imageSrc: '/projects/image-deblurring.svg',
     imageAlt: 'Image deblurring before-after',
     featured: false,
     hue: 162,
     tag: 'vision',
-    technologies: ['TensorFlow', 'Keras', 'OpenCV'],
+    technologies: ['PyTorch', 'torchvision', 'NumPy'],
     githubUrl: 'https://github.com/Aditya-gam/Deblurring-Autoencoders',
   },
   {
@@ -170,7 +178,7 @@ export const moreProjects: ProjectData[] = [
   {
     title: 'Tech Mock API',
     description:
-      'MERN platform letting developers spin up custom mock REST endpoints for testing.',
+      'MERN platform letting developers spin up custom mock REST endpoints for testing. Built with Prasanna Patni.',
     bullets: ['MERN stack', 'Dynamic endpoint generation', 'Developer tooling'],
     imageSrc: '/projects/tech-mock-api.svg',
     imageAlt: 'Tech Mock API dashboard',
@@ -191,8 +199,7 @@ export const moreProjects: ProjectData[] = [
     hue: 24,
     tag: 'dashboard',
     technologies: ['React', 'Redux', 'Node.js', 'MongoDB'],
-    // githubUrl intentionally omitted — previously duplicated Tech Mock API's
-    // repo. Provide the correct Admin Dashboard repo URL to restore the link.
+    githubUrl: 'https://github.com/Aditya-gam/Admin-Dashboard',
   },
 ];
 
